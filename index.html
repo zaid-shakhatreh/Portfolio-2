@@ -1,108 +1,206 @@
-<!-- Certifications & Courses Section -->
-    <section id="certifications">
-      <div class="section-header">
-        <span class="section-tag">LEARNING & CREDENTIALS</span>
-        <h2>Certifications & Courses</h2>
-      </div>
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zaid Shakhatreh | Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --bg-secondary: #121722;
+      --card: #161c2a;
+      --border: #252e42;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --green: #22c55e;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
 
-      <div class="certs-grid">
-        <article class="cert-card">
-          <div>
-            <h3 class="cert-title">INTRO TO C++</h3>
-            <div class="cert-platform">
-              Programming Advices Platform
-              <span class="cert-year">2025</span>
-            </div>
-          </div>
-          <a href="CertificationsInGitHub/introduction-To-Programming-Using-C-level-2.pdf" target="_blank" class="cert-link">View Certificate ↗</a>
-        </article>
+    [data-theme="light"] {
+      --bg: #f8fafc;
+      --bg-secondary: #ffffff;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --accent-hover: #0369a1;
+      --accent-soft: rgba(2, 132, 199, 0.1);
+      --green: #16a34a;
+      --shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+    }
 
-        <article class="cert-card">
-          <div>
-            <h3 class="cert-title">OOP C++</h3>
-            <div class="cert-platform">
-              Programming Advices Platform
-              <span class="cert-year">2025</span>
-            </div>
-          </div>
-          <a href="CertificationsInGitHub/OOP-As-It-Should-Be-concepts.pdf" target="_blank" class="cert-link">View Certificate ↗</a>
-        </article>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
 
-        <article class="cert-card">
-          <div>
-            <h3 class="cert-title">APPLICATIONS OOP IN C++</h3>
-            <div class="cert-platform">
-              Programming Advices Platform
-              <span class="cert-year">2026</span>
-            </div>
-          </div>
-          <a href="CertificationsInGitHub/OOP-As-It-Should-Be-applications.pdf" target="_blank" class="cert-link">View Certificate ↗</a>
-        </article>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
 
-        <article class="cert-card">
-          <div>
-            <h3 class="cert-title">DATA STRUCTURE</h3>
-            <div class="cert-platform">
-              Programming Advices Platform
-              <span class="cert-year">2026</span>
-            </div>
-          </div>
-          <a href="CertificationsInGitHub/Data-Structures-level1.pdf" target="_blank" class="cert-link">View Certificate ↗</a>
-        </article>
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-        <article class="cert-card">
-          <div>
-            <h3 class="cert-title">INTRO TO C#</h3>
-            <div class="cert-platform">
-              Programming Advices Platform
-              <span class="cert-year">2026</span>
-            </div>
-          </div>
-          <a href="CertificationsInGitHub/C-Sharp-level-1.pdf" target="_blank" class="cert-link">View Certificate ↗</a>
-        </article>
+    .container {
+      width: min(1080px, 90%);
+      margin: 0 auto;
+    }
 
-        <article class="cert-card">
-          <div>
-            <h3 class="cert-title">INTRO TO SQL</h3>
-            <div class="cert-platform">
-              Programming Advices Platform
-              <span class="cert-year">2026</span>
-            </div>
-          </div>
-          <a href="CertificationsInGitHub/Database-level-1-sql-concepts-and-practice.pdf" target="_blank" class="cert-link">View Certificate ↗</a>
-        </article>
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(12px);
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
 
-        <article class="cert-card">
-          <div>
-            <h3 class="cert-title">ADVANCED SQL</h3>
-            <div class="cert-platform">
-              Programming Advices Platform
-              <span class="cert-year">2026</span>
-            </div>
-          </div>
-          <a href="CertificationsInGitHub/Database-SQL-Projects-practice.pdf" target="_blank" class="cert-link">View Certificate ↗</a>
-        </article>
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 70px;
+    }
 
-        <article class="cert-card">
-          <div>
-            <h3 class="cert-title">OOP IN C#</h3>
-            <div class="cert-platform">
-              Programming Advices Platform
-              <span class="cert-year">2026</span>
-            </div>
-          </div>
-          <a href="CertificationsInGitHub/OPP-in-C-Sharp.pdf" target="_blank" class="cert-link">View Certificate ↗</a>
-        </article>
+    .logo {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: -0.5px;
+    }
 
-        <article class="cert-card">
-          <div>
-            <h3 class="cert-title">ADO.NET</h3>
-            <div class="cert-platform">
-              Programming Advices Platform
-              <span class="cert-year">2026</span>
-            </div>
-          </div>
-          <a href="CertificationsInGitHub/ADO.NET.pdf" target="_blank" class="cert-link">View Certificate ↗</a>
-        </article>
-      </div>
-    </section>
+    .logo span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.94rem;
+      color: var(--muted);
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .theme-btn {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 500;
+      transition: border-color 0.2s, transform 0.15s;
+    }
+
+    .theme-btn:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 96px 0 80px;
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 8px var(--green);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -1px;
+      margin-bottom: 12px;
+    }
+
+    .hero h2 {
+      font-size: clamp(1.15rem, 2.2vw, 1.5rem);
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 600px;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: all 0.2s ease;
+      border: 1px solid transparent;
+    }
+
+    .btn svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #06131f;
