@@ -44,7 +44,7 @@
     }
 
     body {
-      font-family: 'Inter', sans-serif;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg);
       color: var(--text);
       line-height: 1.65;
@@ -427,15 +427,18 @@
     }
 
     .cert-card {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 22px 24px;
-      min-height: 152px;
+      padding: 26px 22px;
+      min-height: 215px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 18px;
+      align-items: center;
+      text-align: center;
+      gap: 20px;
       transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
@@ -446,54 +449,53 @@
     }
 
     .cert-title {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       font-size: 1rem;
       font-weight: 700;
-      letter-spacing: 0.3px;
+      letter-spacing: 0.25px;
       text-transform: uppercase;
       color: var(--text);
-      margin-bottom: 6px;
+      margin-bottom: 10px;
       line-height: 1.35;
     }
 
-    .cert-meta {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
     .cert-platform {
-      font-size: 0.88rem;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.9rem;
+      font-weight: 400;
       color: var(--muted);
-      line-height: 1.4;
+      line-height: 1.45;
     }
 
     .cert-year {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.76rem;
-      font-weight: 500;
-      padding: 3px 9px;
-      border-radius: 7px;
+      display: inline-block;
+      margin-top: 8px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+      padding: 3px 10px;
+      border-radius: 999px;
       background: var(--accent-soft);
+      border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
       color: var(--accent);
-      white-space: nowrap;
     }
 
     .cert-link {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       font-size: 0.88rem;
       font-weight: 600;
+      letter-spacing: 0;
       color: var(--accent);
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      width: fit-content;
       transition: color 0.2s, transform 0.2s;
     }
 
     .cert-link:hover {
       color: var(--accent-hover);
-      transform: translateX(2px);
+      transform: translateY(-1px);
     }
 
     /* Contact */
@@ -717,8 +719,8 @@
         <article class="cert-card">
           <div>
             <h3 class="cert-title">INTRO TO C++</h3>
-            <div class="cert-meta">
-              <span class="cert-platform">Programming Advices Platform</span>
+            <div class="cert-platform">
+              Programming Advices Platform<br>
               <span class="cert-year">2025</span>
             </div>
           </div>
@@ -728,8 +730,8 @@
         <article class="cert-card">
           <div>
             <h3 class="cert-title">OOP C++</h3>
-            <div class="cert-meta">
-              <span class="cert-platform">Programming Advices Platform</span>
+            <div class="cert-platform">
+              Programming Advices Platform<br>
               <span class="cert-year">2025</span>
             </div>
           </div>
@@ -739,8 +741,8 @@
         <article class="cert-card">
           <div>
             <h3 class="cert-title">APPLICATIONS OOP IN C++</h3>
-            <div class="cert-meta">
-              <span class="cert-platform">Programming Advices Platform</span>
+            <div class="cert-platform">
+              Programming Advices Platform<br>
               <span class="cert-year">2026</span>
             </div>
           </div>
@@ -750,8 +752,8 @@
         <article class="cert-card">
           <div>
             <h3 class="cert-title">DATA STRUCTURE</h3>
-            <div class="cert-meta">
-              <span class="cert-platform">Programming Advices Platform</span>
+            <div class="cert-platform">
+              Programming Advices Platform<br>
               <span class="cert-year">2026</span>
             </div>
           </div>
@@ -761,8 +763,8 @@
         <article class="cert-card">
           <div>
             <h3 class="cert-title">INTRO TO C#</h3>
-            <div class="cert-meta">
-              <span class="cert-platform">Programming Advices Platform</span>
+            <div class="cert-platform">
+              Programming Advices Platform<br>
               <span class="cert-year">2026</span>
             </div>
           </div>
@@ -772,8 +774,8 @@
         <article class="cert-card">
           <div>
             <h3 class="cert-title">INTRO TO SQL</h3>
-            <div class="cert-meta">
-              <span class="cert-platform">Programming Advices Platform</span>
+            <div class="cert-platform">
+              Programming Advices Platform<br>
               <span class="cert-year">2026</span>
             </div>
           </div>
@@ -783,8 +785,8 @@
         <article class="cert-card">
           <div>
             <h3 class="cert-title">ADVANCED SQL</h3>
-            <div class="cert-meta">
-              <span class="cert-platform">Programming Advices Platform</span>
+            <div class="cert-platform">
+              Programming Advices Platform<br>
               <span class="cert-year">2026</span>
             </div>
           </div>
@@ -794,8 +796,8 @@
         <article class="cert-card">
           <div>
             <h3 class="cert-title">OOP IN C#</h3>
-            <div class="cert-meta">
-              <span class="cert-platform">Programming Advices Platform</span>
+            <div class="cert-platform">
+              Programming Advices Platform<br>
               <span class="cert-year">2026</span>
             </div>
           </div>
@@ -805,8 +807,8 @@
         <article class="cert-card">
           <div>
             <h3 class="cert-title">ADO.NET</h3>
-            <div class="cert-meta">
-              <span class="cert-platform">Programming Advices Platform</span>
+            <div class="cert-platform">
+              Programming Advices Platform<br>
               <span class="cert-year">2026</span>
             </div>
           </div>
